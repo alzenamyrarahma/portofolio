@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio — Pendidikan Multimedia UPI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar Simpel & Rapi -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="nav-brand"
+          >AMR<span class="accent">.dev</span></a
+        >
+
+        <nav class="nav-menu" id="nav-menu">
+          <a href="#home" class="nav-link active">Beranda</a>
+          <a href="#about" class="nav-link">Tentang Saya</a>
+          <a href="#education" class="nav-link">Pendidikan</a>
+          <a href="#skills" class="nav-link">Keahlian</a>
+          <a href="#projects" class="nav-link">Proyek</a>
+          <a href="#interests" class="nav-link">Minat & Rencana</a>
+          <a href="#contact" class="nav-link">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 01. HERO SECTION + ID CARD -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Kiri: Perkenalan -->
+        <div class="hero-text">
+          <p class="hero-welcome" data-aos="fade-up" data-aos-delay="50">
+            Halo, Saya
+          </p>
+          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="120">
+            Alzena Myra Rahma
+          </h1>
+          <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="190">
+            Mahasiswa Pendidikan Multimedia •
+            <span class="accent">Web & Interactive Media Developer</span>
+          </h2>
+
+          <p class="hero-desc" data-aos="fade-up" data-aos-delay="260">
+            Mahasiswa Semester 5 Program Studi
+            <strong>Pendidikan Multimedia</strong> Universitas Pendidikan
+            Indonesia (Kampus Cibiru) dengan latar belakang kejuruan
+            <strong>Teknik Komputer dan Jaringan (TKJ)</strong>. Berfokus pada
+            pengembangan aplikasi web, game edukasi, dan sistem pembelajaran
+            digital.
+          </p>
+
+          <div class="hero-cta" data-aos="fade-up" data-aos-delay="330">
+            <a href="#projects" class="btn-primary">Lihat Proyek</a>
+            <a href="#about" class="btn-outline">Tentang Saya</a>
+          </div>
+
+          <div class="social-links" data-aos="fade-up" data-aos-delay="400">
+            <a
+              href="https://github.com/alzenamyrarahma"
+              target="_blank"
+              class="social-icon"
+              title="GitHub"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="17"
+                height="17"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                />
+              </svg>
+            </a>
+            <a
+              href="mailto:alzenamyrarahma@upi.edu"
+              class="social-icon"
+              title="Email"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="17"
+                height="17"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kanan: ID Card Interaktif Kompak -->
+        <div class="idcard-stage" data-aos="zoom-in" data-aos-delay="220">
+          <div class="lanyard-strap"></div>
+          <div class="lanyard-clip"></div>
+
+          <div
+            class="id-card"
+            id="id-card"
+            onclick="flipIdCard()"
+            title="Klik untuk membalik ID Card"
+          >
+            <div class="id-card-inner">
+              <!-- Sisi Depan -->
+              <div class="id-card-front">
+                <div class="id-top-bar">
+                  <span class="id-uni">UPI • CIBIRU</span>
+                  <span class="id-badge">STUDENT</span>
+                </div>
+
+                <div class="id-photo-box">
+                  <img src="assets/id-foto.jpg" alt="Foto Alzena" />
+                </div>
+
+                <div class="id-info">
+                  <h3>Alzena Myra Rahma</h3>
+                  <p class="id-nim">NIM: 2409404</p>
+                  <p class="id-prodi">Pendidikan Multimedia</p>
+                </div>
+
+                <div class="id-bottom-bar">
+                  <span class="id-code">UPI-PM-2026</span>
+                  <span class="id-flip-hint">Balik ↻</span>
+                </div>
+              </div>
+
+              <!-- Sisi Belakang -->
+              <div class="id-card-back">
+                <div class="id-top-bar">
+                  <span class="id-uni">PROFIL SINGKAT</span>
+                  <span class="id-badge">2026</span>
+                </div>
+
+                <div class="id-back-content">
+                  <p class="id-motto">
+                    “Berpikir logis, membangun sistem, dan menciptakan solusi
+                    teknologi pendidikan.”
+                  </p>
+                  <div class="id-detail-list">
+                    <div>
+                      <span>Asal Kejuruan</span>
+                      <strong>SMK — Teknik Komputer & Jaringan</strong>
+                    </div>
+                    <div>
+                      <span>Fokus Karya</span>
+                      <strong>Web Development & Game Edukasi</strong>
+                    </div>
+                    <div>
+                      <span>Domisili</span>
+                      <strong>Bandung, Jawa Barat</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="id-bottom-bar">
+                  <span class="id-code">ID CARD</span>
+                  <span class="id-flip-hint">Depan ↺</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. TENTANG SAYA -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-heading" data-aos="fade-up">
+          Tentang <span class="accent">Saya</span>
+        </h2>
+
+        <div class="about-container" data-aos="fade-up" data-aos-delay="100">
+          <div class="about-story">
+            <p data-aos="fade-up" data-aos-delay="140">
+              Ketertarikan saya di bidang teknologi dimulai sejak menempuh
+              pendidikan menengah di jurusan
+              <strong>Teknik Komputer dan Jaringan (TKJ)</strong>. Selama di
+              SMK, saya banyak mempelajari cara kerja sistem komputer dari sisi
+              infrastruktur mulai dari perakitan perangkat keras, instalasi
+              sistem operasi, konfigurasi jaringan lokal, hingga menganalisis
+              dan menyelesaikan berbagai permasalahan teknis
+              (<em>troubleshooting</em>). Pengalaman tersebut melatih pola pikir
+              saya agar selalu terstruktur, teliti, dan logis dalam menghadapi
+              setiap persoalan.
+            </p>
+            <p data-aos="fade-up" data-aos-delay="210">
+              Saat ini, saya merupakan Mahasiswa semester 5 Program Studi
+              <strong>Pendidikan Multimedia</strong> di
+              <strong
+                >Universitas Pendidikan Indonesia (UPI) Kampus Cibiru</strong
+              >. Fondasi teknis yang saya miliki berkembang ke ranah rekayasa
+              perangkat lunak, pemrograman web, logika algoritma, serta
+              perancangan media interaktif. Perpaduan antara pemahaman
+              infrastruktur jaringan dan pengembangan aplikasi membuat saya
+              terbiasa melihat sebuah produk digital secara utuh, baik dari sisi
+              arsitektur sistem maupun pengalaman penggunanya.
+            </p>
+            <p data-aos="fade-up" data-aos-delay="280">
+              Di luar proyek yang sedang saya kerjakan saat ini seperti
+              pengembangan <em>game</em> edukasi dan aplikasi berbasis web, saya
+              juga memiliki ketertarikan yang luas terhadap berbagai cabang
+              teknologi komputasi lainnya. Meskipun sebagian di antaranya belum
+              saya dalami secara penuh karena fokus proyek yang berjalan, saya
+              memiliki antusiasme tinggi untuk terus mengeksplorasi bidang baru
+              seperti kecerdasan buatan (AI), teknologi imersif (VR/AR), maupun
+              integrasi perangkat cerdas ke dalam media pembelajaran modern.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <div
+              class="feature-card"
+              data-aos="fade-right"
+              data-aos-delay="160"
+            >
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <h3>Pengembangan Web & Game</h3>
+              <p>
+                Membangun struktur antarmuka web yang responsif serta menyusun
+                logika interaktif pada game edukasi.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-left" data-aos-delay="240">
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <h3>Fondasi Sistem & Adaptabilitas</h3>
+              <p>
+                Berbekal dasar TKJ dan algoritma pemrograman untuk terus
+                beradaptasi mempelajari teknologi komputasi baru.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. PENDIDIKAN & PENGALAMAN PKL -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-heading" data-aos="fade-up">
+          Pendidikan & <span class="accent">Pengalaman</span>
+        </h2>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-left" data-aos-delay="80">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>S1 Pendidikan Multimedia</h3>
+              <p class="timeline-meta">
+                <span class="accent"
+                  >Universitas Pendidikan Indonesia (Kampus Cibiru)</span
+                >
+                | 2024 — Sekarang (Semester 5)
+              </p>
+              <p class="timeline-desc">
+                Mempelajari perancangan perangkat lunak dan media pembelajaran
+                digital. Mata kuliah relevan yang telah ditempuh meliputi
+                <strong>Algoritma dan Struktur Data</strong>,
+                <strong>Pemrograman Berorientasi Objek (PBO)</strong>,
+                <strong>Desain dan Pemrograman Web</strong>,
+                <strong>Teknologi Imersif</strong>, serta
+                <strong>Animasi 3D</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left" data-aos-delay="180">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Teknik Komputer dan Jaringan (TKJ)</h3>
+              <p class="timeline-meta">
+                <span class="accent">SMK Plus YSB Suryalaya</span> | Pendidikan
+                Menengah Kejuruan
+              </p>
+              <p class="timeline-desc">
+                Mempelajari instalasi dan konfigurasi jaringan komputer lokal
+                maupun luas, administrasi sistem dasar, perakitan perangkat
+                keras, serta analisis perbaikan gangguan teknis
+                (<em>troubleshooting</em>).
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left" data-aos-delay="280">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>
+                Praktik Kerja Lapangan (PKL) — Bidang Teknik Komputer & Jaringan
+              </h3>
+              <p class="timeline-meta">
+                <span class="accent">RADAR BOGOR</span> | Bersertifikat PKL
+              </p>
+              <p class="timeline-desc">
+                Terlibat langsung dalam operasional dukungan teknis (<em
+                  >IT Support</em
+                >), pemeliharaan perangkat keras dan lunak, pengecekan
+                konektivitas jaringan harian, serta dokumentasi inventaris
+                perangkat kerja.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. KEAHLIAN & TOOLS (IKON KECIL RAPI) -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-heading" data-aos="fade-up">
+          Keahlian & <span class="accent">Tools</span>
+        </h2>
+
+        <div class="skills-group" data-aos="fade-up" data-aos-delay="80">
+          <p class="skills-category-label">PEMROGRAMAN, JARINGAN & SISTEM</p>
+          <div class="skills-pills">
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="100">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                alt="HTML5"
+                class="tool-icon"
+              />
+              <span>HTML5</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="150">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                alt="CSS3"
+                class="tool-icon"
+              />
+              <span>CSS3</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="200">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JavaScript"
+                class="tool-icon"
+              />
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="250">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+                alt="C#"
+                class="tool-icon"
+              />
+              <span>Logika & Game Scripting</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="300">
+              <svg
+                class="tool-icon-svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#38bdf8"
+                stroke-width="2"
+              >
+                <rect x="2" y="2" width="20" height="8" rx="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" />
+                <line x1="6" y1="6" x2="6.01" y2="6" />
+                <line x1="6" y1="18" x2="6.01" y2="18" />
+              </svg>
+              <span>Jaringan Dasar & Troubleshooting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-group" data-aos="fade-up" data-aos-delay="140">
+          <p class="skills-category-label">APLIKASI & TOOLS</p>
+          <div class="skills-pills">
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="160">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                alt="VS Code"
+                class="tool-icon"
+              />
+              <span>VS Code</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="200">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                alt="Git"
+                class="tool-icon"
+              />
+              <span>Git</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="240">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                alt="GitHub"
+                class="tool-icon invert-icon"
+              />
+              <span>GitHub</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="280">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg"
+                alt="Game Engine"
+                class="tool-icon invert-icon"
+              />
+              <span>Game Engine</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="320">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+                alt="Figma"
+                class="tool-icon"
+              />
+              <span>Figma</span>
+            </div>
+            <div class="skill-pill" data-aos="zoom-in" data-aos-delay="360">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg"
+                alt="Blender"
+                class="tool-icon"
+              />
+              <span>Blender 3D</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-group" data-aos="fade-up" data-aos-delay="200">
+          <p class="skills-category-label">
+            BIDANG LAIN YANG SIAP DIEKSPLORASI
+          </p>
+          <div class="skills-pills">
+            <div
+              class="skill-pill subtle"
+              data-aos="zoom-in"
+              data-aos-delay="220"
+            >
+              <span>Artificial Intelligence & LLM</span>
+            </div>
+            <div
+              class="skill-pill subtle"
+              data-aos="zoom-in"
+              data-aos-delay="260"
+            >
+              <span>Virtual & Augmented Reality (VR/AR)</span>
+            </div>
+            <div
+              class="skill-pill subtle"
+              data-aos="zoom-in"
+              data-aos-delay="300"
+            >
+              <span>Internet of Things (IoT)</span>
+            </div>
+            <div
+              class="skill-pill subtle"
+              data-aos="zoom-in"
+              data-aos-delay="340"
+            >
+              <span>Cloud Computing</span>
+            </div>
+            <div
+              class="skill-pill subtle"
+              data-aos="zoom-in"
+              data-aos-delay="380"
+            >
+              <span>Backend & Basis Data Lanjut</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. PROYEK SAYA -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-heading" data-aos="fade-up">
+          Proyek <span class="accent">Saya</span>
+        </h2>
+
+        <div class="projects-grid">
+          <!-- Proyek 1 -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="project-slider">
+              <div class="slides">
+                <div class="slide active slide-img">
+                  <span class="slide-badge">Kompetisi • On Progress</span>
+                  <img
+                    src="assets/hijaiyah-1.jpeg"
+                    alt="Layar Utama Ngaji Yuk"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge">Input Pemain</span>
+                  <img src="assets/hijaiyah-2.jpeg" alt="Ayo Belajar Bersama" />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge">Interaksi</span>
+                  <img src="assets/hijaiyah-3.jpeg" alt="Sapaan Pemain" />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge">Menu & Audio</span>
+                  <img
+                    src="assets/hijaiyah-4.jpeg"
+                    alt="Menu Pengaturan Suara"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge">Pilih Huruf</span>
+                  <img
+                    src="assets/hijaiyah-5.jpeg"
+                    alt="Pilih Huruf Hijaiyah"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge">Materi & Tulis</span>
+                  <img src="assets/hijaiyah-6.jpeg" alt="Belajar Huruf Alif" />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge">Kosakata & Latihan</span>
+                  <img src="assets/hijaiyah-7.jpeg" alt="Belajar Huruf Ba" />
+                </div>
+              </div>
+              <button
+                class="slider-arrow prev"
+                onclick="moveSlide(this, -1)"
+                aria-label="Sebelumnya"
+              >
+                ❮
+              </button>
+              <button
+                class="slider-arrow next"
+                onclick="moveSlide(this, 1)"
+                aria-label="Berikutnya"
+              >
+                ❯
+              </button>
+            </div>
+
+            <div class="project-content">
+              <h3>Game Edukasi "Ngaji Yuk: Huruf Hijaiyah"</h3>
+              <p class="project-summary">
+                Proyek pengembangan <em>game</em> edukasi interaktif untuk
+                kebutuhan kompetisi sekaligus media belajar mengenal harakat,
+                kosakata bahasa Arab, dan latihan menulis huruf hijaiyah.
+                Berperan sebagai <em>Game Programmer</em> yang menangani logika
+                alur, fitur tulis, dan audio.
+              </p>
+              <div class="project-tags">
+                <span>Game Programming</span>
+                <span>Audio & Harakat</span>
+                <span>Fitur Ayo Tulis</span>
+              </div>
+              <button
+                onclick="openProjectModal('hijaiyah')"
+                class="project-link-btn"
+              >
+                Lihat Detail Proses ↗
+              </button>
+            </div>
+          </article>
+
+          <!-- Proyek 2 -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="project-slider">
+              <div class="slides">
+                <div class="slide active slide-img">
+                  <span class="slide-badge done">On Progress</span>
+                  <img src="assets/competia-1.png" alt="Beranda Competia" />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Katalog Lomba</span>
+                  <img src="assets/competia-2.png" alt="Semua Lomba Aktif" />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Filter Kategori</span>
+                  <img
+                    src="assets/competia-3.png"
+                    alt="Filter Lomba Competia"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Submit Lomba</span>
+                  <img
+                    src="assets/competia-4.png"
+                    alt="Formulir Submit Lomba"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Blog & Artikel</span>
+                  <img
+                    src="assets/competia-5.png"
+                    alt="Halaman Blog Competia"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Hubungi Kami</span>
+                  <img
+                    src="assets/competia-6.png"
+                    alt="Halaman Kontak Competia"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Tim Pengembang</span>
+                  <img
+                    src="assets/competia-7.png"
+                    alt="Tim Pengembang Competia"
+                  />
+                </div>
+              </div>
+              <button
+                class="slider-arrow prev"
+                onclick="moveSlide(this, -1)"
+                aria-label="Sebelumnya"
+              >
+                ❮
+              </button>
+              <button
+                class="slider-arrow next"
+                onclick="moveSlide(this, 1)"
+                aria-label="Berikutnya"
+              >
+                ❯
+              </button>
+            </div>
+
+            <div class="project-content">
+              <h3>Website Portal Kompetisi "Competia"</h3>
+              <p class="project-summary">
+                Pengembangan platform web informasi kompetisi nasional yang
+                dilengkapi fitur pencarian, penyaringan kategori lomba, formulir
+                pengajuan lomba baru (<em>Submit Lomba</em>), serta halaman
+                artikel panduan. Berperan sebagai <em>Web Programmer</em>.
+              </p>
+              <div class="project-tags">
+                <span>HTML5 & CSS3</span>
+                <span>JavaScript</span>
+                <span>Web Portal</span>
+              </div>
+              <button
+                onclick="openProjectModal('webdev')"
+                class="project-link-btn"
+              >
+                Lihat Detail Proses ↗
+              </button>
+            </div>
+          </article>
+
+          <!-- Proyek 3 -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="280">
+            <div class="project-slider">
+              <div class="slides">
+                <div class="slide active slide-img">
+                  <span class="slide-badge done">Selesai</span>
+                  <img
+                    src="assets/pixellab-1.png"
+                    alt="Halaman Utama PixelLab"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Tone Editor</span>
+                  <img
+                    src="assets/pixellab-2.png"
+                    alt="Pengaturan Tone Foto PixelLab"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Preset Warna</span>
+                  <img
+                    src="assets/pixellab-3.png"
+                    alt="Koleksi Preset PixelLab"
+                  />
+                </div>
+                <div class="slide slide-img">
+                  <span class="slide-badge done">Profil Karya</span>
+                  <img
+                    src="assets/pixellab-4.png"
+                    alt="Profil Pembuat PixelLab"
+                  />
+                </div>
+              </div>
+              <button
+                class="slider-arrow prev"
+                onclick="moveSlide(this, -1)"
+                aria-label="Sebelumnya"
+              >
+                ❮
+              </button>
+              <button
+                class="slider-arrow next"
+                onclick="moveSlide(this, 1)"
+                aria-label="Berikutnya"
+              >
+                ❯
+              </button>
+            </div>
+
+            <div class="project-content">
+              <h3>PixelLab — Studio Edit Warna & Filter Web</h3>
+              <p class="project-summary">
+                Aplikasi pengolahan dan eksperimen karakter warna foto secara
+                <em>real-time</em> langsung di browser tanpa aplikasi tambahan.
+                Dilengkapi fitur unggah foto, pengaturan <em>tone</em> manual,
+                koleksi <em>preset</em> siap pakai, serta ekspor hasil edit.
+              </p>
+              <div class="project-tags">
+                <span>HTML5 & CSS3</span>
+                <span>JavaScript Canvas</span>
+                <span>Image Processing</span>
+              </div>
+              <div class="project-dual-actions">
+                <button
+                  onclick="openProjectModal('lms')"
+                  class="project-link-btn"
+                >
+                  Detail ↗
+                </button>
+                <a
+                  href="https://github.com/alzenamyrarahma"
+                  target="_blank"
+                  class="project-link-btn"
+                  >GitHub ↗</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. MINAT KAJIAN & RENCANA PENGEMBANGAN -->
+    <section id="interests" class="section">
+      <div class="container">
+        <h2 class="section-heading" data-aos="fade-up">
+          Minat Kajian & <span class="accent">Rencana Pengembangan</span>
+        </h2>
+
+        <div class="research-panel" data-aos="fade-up" data-aos-delay="120">
+          <div class="research-header">
+            <h3>Arah Eksplorasi Teknologi & Media Pembelajaran</h3>
+            <p>
+              Pilih topik di bawah untuk melihat rencana pendalaman materi dan
+              pengembangan proyek ke depan:
+            </p>
+          </div>
+
+          <div class="research-buttons">
+            <button class="res-chip active" onclick="selectTopic('game', this)">
+              Game-Based Learning
+            </button>
+            <button class="res-chip" onclick="selectTopic('ai', this)">
+              AI / LLM untuk Edukasi
+            </button>
+            <button class="res-chip" onclick="selectTopic('vr', this)">
+              VR / AR Interaktif
+            </button>
+            <button class="res-chip" onclick="selectTopic('iot', this)">
+              IoT & Cloud Computing
+            </button>
+          </div>
+
+          <div id="topic-output" class="research-output">
+            <h4>Pengembangan Game Edukasi Berbasis Logika & Algoritma</h4>
+            <p>
+              Ke depannya, saya berencana memperdalam pengembangan
+              <em>game</em> edukasi dengan menerapkan mekanik
+              <em>Game-Based Learning</em> yang lebih terstruktur. Tujuannya
+              adalah menciptakan media pembelajaran interaktif yang tidak hanya
+              menarik secara visual, tetapi juga mampu melatih pola pikir logis
+              dan pemecahan masalah pengguna secara bertahap melalui sistem
+              tantangan, umpan balik otomatis, dan evaluasi hasil belajar yang
+              terukur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. KONTAK SAYA (EMAIL & LOGO WHATSAPP LANGSUNG KE WA PRIBADI) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-heading" data-aos="fade-up">
+          Kontak <span class="accent">Saya</span>
+        </h2>
+
+        <div class="contact-card" data-aos="zoom-in" data-aos-delay="120">
+          <h3>Informasi Kontak</h3>
+          <p>
+            Untuk komunikasi akademik maupun informasi lebih lanjut terkait
+            portofolio ini, saya dapat dihubungi melalui email atau WhatsApp
+            berikut:
+          </p>
+
+          <div class="contact-buttons">
+            <a href="mailto:alzenamyrarahma@upi.edu" class="btn-primary"
+              >alzenamyrarahma@upi.edu</a
+            >
+
+            <a
+              href="https://wa.me/6287844396852"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="wa-logo-btn"
+              title="Hubungi via WhatsApp"
+              aria-label="WhatsApp"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="currentColor"
+              >
+                <path
+                  d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.475 1.328 4.988L2 22l5.184-1.359a9.927 9.927 0 0 0 4.847 1.266h.004c5.515 0 9.969-4.454 9.969-9.969A9.914 9.914 0 0 0 19.08 4.92 9.914 9.914 0 0 0 12.031 2zm5.822 14.129c-.246.693-1.434 1.324-1.988 1.406-.508.076-1.152.108-1.859-.117-.43-.136-.98-.318-1.688-.623-2.971-1.283-4.91-4.273-5.059-4.471-.148-.197-1.209-1.607-1.209-3.066 0-1.459.766-2.176 1.037-2.473.271-.297.592-.371.789-.371.197 0 .395.002.568.01.182.009.426-.069.666.508.246.592.838 2.043.912 2.191.074.148.123.321.025.518-.099.197-.148.321-.296.494-.148.173-.312.386-.445.518-.148.148-.302.309-.13.605.173.297.767 1.265 1.646 2.049 1.131 1.008 2.084 1.321 2.381 1.469.296.148.469.124.642-.074.173-.197.741-.864.938-1.16.198-.297.395-.247.667-.148.271.099 1.728.815 2.025.963.296.148.494.222.568.346.074.123.074.716-.173 1.409z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>
+          © 2026 <strong>Alzena Myra Rahma</strong> • Portofolio Pendidikan
+          Multimedia UPI
+        </p>
+      </div>
+    </footer>
+
+    <!-- POP-UP MODAL DETAIL PROYEK -->
+    <div
+      id="detail-modal"
+      class="modal-backdrop"
+      onclick="closeModalBackdrop(event, 'detail-modal')"
+    >
+      <div class="modal-card">
+        <div class="modal-top">
+          <div>
+            <span id="modal-badge" class="modal-badge">DETAIL</span>
+            <h3 id="modal-title">Judul</h3>
+          </div>
+          <button onclick="closeModal('detail-modal')" class="modal-close">
+            ×
+          </button>
+        </div>
+        <div id="modal-body" class="modal-body"></div>
+        <div class="modal-footer">
+          <button onclick="closeModal('detail-modal')" class="btn-primary">
+            Tutup
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
